@@ -9,6 +9,8 @@
   | [![05-ownership.png](https://i.postimg.cc/B6FgNJ68/05-ownership.png)](https://postimg.cc/dkqrVPGv) | [![06-showrooms.png](https://i.postimg.cc/qRKLQpR3/06-showrooms.png)](https://postimg.cc/k6nKg3WJ) |
   | [![07-languages.png](https://i.postimg.cc/wvNVF9vD/07-languages.png)](https://postimg.cc/bDzkwc1v) | [![08-requirements.png](https://i.postimg.cc/C18NJw1N/08-requirements.png)](https://postimg.cc/N9gmjqR9) |
 
+<img width="720" height="406" alt="NATIVE+ Dealership" src="https://github.com/user-attachments/assets/6a15b71c-ee64-45ad-9131-2b78dc5a9dd3" />
+
 </details>
 
 # [NATIVE+] Dealership
